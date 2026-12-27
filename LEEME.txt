@@ -1,8 +1,15 @@
-MI PLANNER PERSONAL
+MI PLANNER PERSONAL — EDICIÓN VERDE AESTHETIC
 
+Incluye agenda, calendario mensual, vista semanal, tareas, notas adhesivas, áreas personales, registro de finanzas y hábitos.
+
+INSTALACIÓN EN IPHONE
 1. Descomprime mi-planner-iphone.zip.
-2. Sube la carpeta a un hosting estático HTTPS (por ejemplo GitHub Pages o Netlify).
-3. Abre la URL en Safari en tu iPhone.
+2. Publica la carpeta mi_planner en un alojamiento web HTTPS (por ejemplo, GitHub Pages o Netlify).
+3. Abre la dirección publicada en Safari.
 4. Pulsa Compartir > Añadir a pantalla de inicio.
 
-Los datos se guardan localmente en el navegador del dispositivo. Usa Exportar respaldo para guardar una copia JSON. No borres los datos del sitio sin exportar antes.
+DATOS Y PRIVACIDAD
+Los datos se guardan localmente en el navegador del dispositivo. No se sincronizan automáticamente entre dispositivos. En Áreas puedes exportar un respaldo JSON e importarlo después. Exporta una copia antes de borrar los datos del sitio o cambiar de navegador.
+
+NOTA
+Para instalarla como aplicación en iPhone se necesita una dirección HTTPS; el archivo ZIP por sí solo no se instala como una app nativa.
