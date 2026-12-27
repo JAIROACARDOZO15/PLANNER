@@ -1,0 +1,8 @@
+MI PLANNER PERSONAL
+
+1. Descomprime mi-planner-iphone.zip.
+2. Sube la carpeta a un hosting estático HTTPS (por ejemplo GitHub Pages o Netlify).
+3. Abre la URL en Safari en tu iPhone.
+4. Pulsa Compartir > Añadir a pantalla de inicio.
+
+Los datos se guardan localmente en el navegador del dispositivo. Usa Exportar respaldo para guardar una copia JSON. No borres los datos del sitio sin exportar antes.
