@@ -1,15 +1,22 @@
-MI PLANNER PERSONAL — EDICIÓN VERDE AESTHETIC
+MI PLANNER — VERDE AESTHETIC
 
-Incluye agenda, calendario mensual, vista semanal, tareas, notas adhesivas, áreas personales, registro de finanzas y hábitos.
+Actualización: módulo Finanzas.
 
-INSTALACIÓN EN IPHONE
-1. Descomprime mi-planner-iphone.zip.
-2. Publica la carpeta mi_planner en un alojamiento web HTTPS (por ejemplo, GitHub Pages o Netlify).
-3. Abre la dirección publicada en Safari.
-4. Pulsa Compartir > Añadir a pantalla de inicio.
+Incluye:
+- Resumen mensual de ingresos laborales, horas y días trabajados.
+- Tarifa por hora editable.
+- Registro de jornadas con cálculo automático de horas y pago.
+- Cuotas mensuales: dos créditos ($600.000), Nancy ($100.000) y Johanna ($100.000).
+- Compromisos mensuales registrados ($1.188.000), editables desde Configuración financiera.
+- Registro de ingresos, gastos y ahorro.
+- Exportación de respaldo completo.
 
-DATOS Y PRIVACIDAD
-Los datos se guardan localmente en el navegador del dispositivo. No se sincronizan automáticamente entre dispositivos. En Áreas puedes exportar un respaldo JSON e importarlo después. Exporta una copia antes de borrar los datos del sitio o cambiar de navegador.
+Datos iniciales de trabajo precargados:
+Diciembre de 2026: 127 horas, 18 días, tarifa de $8.337/hora e ingresos calculados de $1.058.799 COP.
 
-NOTA
-Para instalarla como aplicación en iPhone se necesita una dirección HTTPS; el archivo ZIP por sí solo no se instala como una app nativa.
+Para actualizar GitHub:
+1. En el repositorio PLANNER, reemplaza index.html, sw.js, manifest.json y LEEME.txt por los de este paquete.
+2. Confirma los cambios en la rama main.
+3. Espera a que GitHub Pages termine el despliegue.
+
+Nota: los datos se guardan localmente en el navegador. Usa Exportar respaldo para conservarlos. Los saldos totales de las deudas no se precargan porque no están confirmados; las cifras de deuda corresponden a cuotas mensuales.
