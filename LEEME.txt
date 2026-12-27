@@ -29,3 +29,10 @@ INSTALACIÓN:
 
 DATOS:
 La migración financiera se aplica una sola vez al abrir la nueva versión. Se conservan otros meses, tareas, notas, eventos y movimientos existentes. Exporta un respaldo completo antes de actualizar por precaución.
+
+
+ACTUALIZACIÓN DE NAVEGACIÓN — V6
+- Barra inferior simplificada a Inicio, Calendario, Movimiento y Áreas.
+- Agenda semanal, Tareas y Notas siguen disponibles dentro de Áreas > Mi organización.
+- No se eliminan los datos existentes de tareas, notas ni eventos.
+- Se actualiza la caché del service worker a v6.
