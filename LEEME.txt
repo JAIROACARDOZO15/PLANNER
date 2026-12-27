@@ -1,22 +1,18 @@
-MI PLANNER — VERDE AESTHETIC
+MI PLANNER — VERDE AESTHETIC INTERACTIVO
 
-Actualización: módulo Finanzas.
+Actualización:
+- Mascota interactiva Oliva con consejos breves.
+- Mensaje de bienvenida y mini-misión diaria.
+- Calendario con números visibles y festivos nacionales de Colombia diferenciados en coral.
+- Leyenda para hoy, festivos y días con actividades.
+- Detalle del festivo al seleccionar el día.
+- Corrección de fecha local y actualización de caché del service worker.
 
-Incluye:
-- Resumen mensual de ingresos laborales, horas y días trabajados.
-- Tarifa por hora editable.
-- Registro de jornadas con cálculo automático de horas y pago.
-- Cuotas mensuales: dos créditos ($600.000), Nancy ($100.000) y Johanna ($100.000).
-- Compromisos mensuales registrados ($1.188.000), editables desde Configuración financiera.
-- Registro de ingresos, gastos y ahorro.
-- Exportación de respaldo completo.
+PUBLICACIÓN:
+1. Descomprime este ZIP.
+2. En el repositorio GitHub PLANNER, reemplaza index.html, sw.js, manifest.json y LEEME.txt.
+3. Haz Commit changes directamente en main.
+4. Espera a que GitHub Pages termine el despliegue.
+5. En iPhone, cierra Mi Planner y vuelve a abrirlo. Si conserva la versión anterior, recarga Safari.
 
-Datos iniciales de trabajo precargados:
-Diciembre de 2026: 127 horas, 18 días, tarifa de $8.337/hora e ingresos calculados de $1.058.799 COP.
-
-Para actualizar GitHub:
-1. En el repositorio PLANNER, reemplaza index.html, sw.js, manifest.json y LEEME.txt por los de este paquete.
-2. Confirma los cambios en la rama main.
-3. Espera a que GitHub Pages termine el despliegue.
-
-Nota: los datos se guardan localmente en el navegador. Usa Exportar respaldo para conservarlos. Los saldos totales de las deudas no se precargan porque no están confirmados; las cifras de deuda corresponden a cuotas mensuales.
+Tus datos locales se conservan si sigues usando el mismo dominio y navegador. Antes de actualizar, exporta un respaldo desde Mi Planner > Áreas > Datos y privacidad.
