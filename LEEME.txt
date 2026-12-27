@@ -1,9 +1,31 @@
-MI PLANNER — CORRECCIÓN DE CARGA
+MI PLANNER — ACTUALIZACIÓN MOVIMIENTO + OLIVA + FINANZAS
 
-Esta actualización corrige un fallo de inicio que podía dejar visible solamente el encabezado.
-- Inicializa de forma segura las colecciones de datos guardados.
-- Conserva los datos existentes compatibles en el mismo navegador.
-- Incluye el panel de Finanzas con horas, pagos, cuotas y movimientos.
-- Actualiza la caché del service worker a v4.
+FINANZAS (respaldo del usuario: diciembre 2026):
+- Tarifa: $8.337 COP/hora.
+- 19 jornadas registradas, 132 horas.
+- Total generado: $1.100.484 COP.
+- Compromisos mensuales: $1.388.000 COP.
+- Cuotas: tarjeta 1 $100.000; tarjeta 2 $100.000; dos créditos $600.000; Gabriela $188.000 (cuota 1 de 3); Nancy $340.000 (cuota única); Betsy $60.000 (cuota única).
+- Johanna eliminada del registro, tal como indica el archivo entregado.
+- Se reemplazan solamente los registros de diciembre de 2026 por la lista confirmada; otros meses se conservan.
 
-Para instalar: reemplaza index.html, sw.js, manifest.json y LEEME.txt en la raíz del repositorio PLANNER y haz Commit changes en main. Espera a que GitHub Pages publique. Luego cierra la app completamente y vuelve a abrirla. No pulses “Reiniciar datos locales” salvo que sea necesario y tengas respaldo.
+MOVIMIENTO:
+- Nueva pestaña Movimiento.
+- Registro de rumbaterapia, caminatas, baile, movilidad, bicicleta, gimnasio u otra actividad.
+- Duración, distancia opcional, cómo te sentiste y nota.
+- Historial y resumen semanal con meta editable (150 min iniciales).
+
+OLIVA:
+- Toca la mascota para abrir opciones interactivas.
+- Consejos, ayuda para empezar, celebración de avances y acceso rápido a Movimiento.
+
+INSTALACIÓN:
+1. Descarga y descomprime el ZIP.
+2. En GitHub PLANNER usa Add file > Upload files.
+3. Sube/reemplaza index.html, sw.js, manifest.json y LEEME.txt.
+4. Commit changes directamente en main.
+5. Espera a que Actions termine.
+6. Cierra Mi Planner por completo y vuelve a abrirlo. La caché cambia a v5.
+
+DATOS:
+La migración financiera se aplica una sola vez al abrir la nueva versión. Se conservan otros meses, tareas, notas, eventos y movimientos existentes. Exporta un respaldo completo antes de actualizar por precaución.
