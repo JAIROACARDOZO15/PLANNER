@@ -1,18 +1,9 @@
-MI PLANNER — VERDE AESTHETIC INTERACTIVO
+MI PLANNER — CORRECCIÓN DE CARGA
 
-Actualización:
-- Mascota interactiva Oliva con consejos breves.
-- Mensaje de bienvenida y mini-misión diaria.
-- Calendario con números visibles y festivos nacionales de Colombia diferenciados en coral.
-- Leyenda para hoy, festivos y días con actividades.
-- Detalle del festivo al seleccionar el día.
-- Corrección de fecha local y actualización de caché del service worker.
+Esta actualización corrige un fallo de inicio que podía dejar visible solamente el encabezado.
+- Inicializa de forma segura las colecciones de datos guardados.
+- Conserva los datos existentes compatibles en el mismo navegador.
+- Incluye el panel de Finanzas con horas, pagos, cuotas y movimientos.
+- Actualiza la caché del service worker a v4.
 
-PUBLICACIÓN:
-1. Descomprime este ZIP.
-2. En el repositorio GitHub PLANNER, reemplaza index.html, sw.js, manifest.json y LEEME.txt.
-3. Haz Commit changes directamente en main.
-4. Espera a que GitHub Pages termine el despliegue.
-5. En iPhone, cierra Mi Planner y vuelve a abrirlo. Si conserva la versión anterior, recarga Safari.
-
-Tus datos locales se conservan si sigues usando el mismo dominio y navegador. Antes de actualizar, exporta un respaldo desde Mi Planner > Áreas > Datos y privacidad.
+Para instalar: reemplaza index.html, sw.js, manifest.json y LEEME.txt en la raíz del repositorio PLANNER y haz Commit changes en main. Espera a que GitHub Pages publique. Luego cierra la app completamente y vuelve a abrirla. No pulses “Reiniciar datos locales” salvo que sea necesario y tengas respaldo.
